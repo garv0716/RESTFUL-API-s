@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Post</title>
+</head>
+<body>
+    <h2>Edit Your Post</h2>
+    <!-- Keep textarea and button inside the form so they are submitted -->
+    <form method="POST" action="/posts/<%= post.id %>">
+        <!-- method-override uses the _method field in the body; include it as a hidden input -->
+        <input type="hidden" name="_method" value="PATCH" />
+        <p>Post Id: <%= post.id %></p>
+        <p>Post Username: <%= post.username %></p>
+        <textarea name="content" id="content"><%= post.content %></textarea>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
