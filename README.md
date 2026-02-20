@@ -154,7 +154,7 @@ Express handles routing, EJS renders UI, and data is stored temporarily in memor
 
 ## Learning Outcomes
 
-This project demonstrates:
+This project helps in learning:
 
 - RESTful API design
 - Express.js routing
